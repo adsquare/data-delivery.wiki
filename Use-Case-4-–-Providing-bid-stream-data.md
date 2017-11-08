@@ -1,6 +1,4 @@
-# Use Case 4 – Providing bid-stream data (SSP) #
-
-As a SSP, you typically want to share data with adsquare for the following reasons:
+As a **SSP**, you typically want to share data with adsquare for the following reasons:
 
 1. Build location based profiles, which could be sold via the adsquare Audience Management Platform (AMP)
 2. Enable adsquare to create a realistic reach forecast for Live! and 360° on top of your supply
