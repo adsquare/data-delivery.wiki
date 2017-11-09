@@ -1,6 +1,6 @@
 # Introduction
 
-Providing raw location data to adsquare helps adsquare to create it's location graph and supports their onboarding capabilities while using location as a proxy.
+Providing raw location data to adsquare helps adsquare to build geo-behavioral segments, provide location insights and footfall measurement as well as onboard offline data. 
 
 ## Streaming (in app SDK) vs. Batch File Processing
 As a data provider for raw location data (e.g. an app publisher), you can provide location data to adsquare two different ways, which are basically:
