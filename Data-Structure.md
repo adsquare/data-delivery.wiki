@@ -12,7 +12,7 @@ Please check the wiki page [DataEvent fields](https://github.com/adsquare/data-d
 ## Normalization and Validation
 Of course, different combinations within this data structure do not make sense, e.g. defining an segment without specifying  any advertising ID (MAID). These events would be filtered out by the adsquare backend, anyway it does not make sense to transmit these fields to adsquare. 
 
-In order to normalize and validate an given event, you can use the EventUtils class, which takes care of this check and returns an Optional with the normalised event (if valid) or nothing (if invalid).
+In order to normalize and validate an given event, you can use the [EventUtils](https://github.com/adsquare/data-delivery/blob/master/lib-data-delivery/src/main/java/com/adsquare/delivery/io/EventUtils.java) class, which takes care of this check and returns an Optional with the normalised event (if valid) or nothing (if invalid).
 
 ```java
 DataEvent event = DataEvent.newBuilder().build();
