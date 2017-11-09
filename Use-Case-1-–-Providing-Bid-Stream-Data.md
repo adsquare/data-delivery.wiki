@@ -1,7 +1,8 @@
+# Introduction
 As a **SSP**, you typically want to share data with adsquare for the following reasons:
 
-1. Build location based profiles, which could be sold via the adsquare Audience Management Platform (AMP)
-2. Enable adsquare to create a realistic reach forecast for Live! and 360° on top of your supply
+1. Build behavioral audience segments, which could be sold via the adsquare Audience Management Platform (AMP)
+2. Enable adsquare to create a realistic reach forecast for the targeting products for your supply
 
 ## Technical Integration ##
 As a SSP you deal with bid requests which contain a lot of information adsquare can not make use of it. Therefore the lib-data-delivery library contains an optimised data structure which ensures a reliable and compact way of transmitting relevant data to adsquare.
