@@ -1,7 +1,7 @@
 # Introduction
 As a **SSP**, you typically want to share data with adsquare for the following reasons:
 
-1. Build behavioral audience segments, which could be sold via the adsquare Audience Management Platform (AMP)
+1. Build audience segments, which could be sold via the adsquare Audience Management Platform (AMP)
 2. Enable adsquare to create a realistic reach forecast for the targeting products for your supply
 
 ## Technical Integration ##
