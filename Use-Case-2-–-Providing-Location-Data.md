@@ -5,7 +5,7 @@ Providing raw location data to adsquare helps advertisers to target POIs, build 
 ## Streaming (in app SDK) vs. Batch File Processing
 As a data provider for raw location data (e.g. an app publisher), you can provide location data to adsquare two different ways, which are basically:
 
-1. **Streaming** location data directly through your app (Android or iOS) by using the open source framework [OpenLocate](https://github.com/OpenLocate) and defining adsquare as an endpoint or...
+1. **Streaming** location data directly through your app ([Android](https://github.com/OpenLocate/openlocate-android) or [iOS](https://github.com/OpenLocate/openlocate-ios)) by using the open source framework [OpenLocate](https://github.com/OpenLocate) and defining adsquare as an endpoint or...
 2. By providing **batch files** and using the data-delivery library to prepare and share the files to adsquare's AWS S3 endpoint.
 
 ### Streaming via OpenLocate
