@@ -3,7 +3,7 @@ Independent of the actual use case, there is one shared data structure called th
 
 The data structure is based on [Apache Avro](https://avro.apache.org), a binary based data serialisation system providing a compact and fast data format. 
 
-Avro relies on JSON schemas, which are shared within this open source library as well (see avro schemas). As you can generate mapping files within almost every programming language, you are not forced to use this java library for your onboarding work but can use other languages as well.
+Avro relies on JSON schemas, which are shared within this open source library as well ([see avro schemas](https://github.com/adsquare/data-delivery/tree/master/lib-data-delivery/avro)). As you can generate mapping files within almost every programming language, you are not forced to use this java library for your onboarding work but can use other languages as well.
 
 ## Fields of the DataEvent data structure
 As the data structure is being used for different use cases, there are most likely more properties and fields available then you are able to provide. No fields are actually mandatory but rather optional.
