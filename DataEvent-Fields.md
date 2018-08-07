@@ -14,7 +14,7 @@ The following table provides an overview of the fields you can transmit to the a
 |`device_manufacturer`|Manufacturer of device|String|`motorola`|`Apple`|
 |`device_model`|Model of device|String|`Moto G (5S) Plus`|`iPhone 7`|
 |`os`|Operating system installed on Device.|String|`Android 7.1.1`|`iOS 11.0.3`|
-|`location_method`|Method of location collected|String `["wifi", "cellular", "fused", "gps", “ip”, “user”]`|`gps`|`ip`
+|`location_method`|Method of location collected|String `["wifi", "cellular", "fused", "gps", “ip”, “user”,“beacon”]`|`gps`|`ip`
 |`location_context`|**Android**: Indicates whether the location was collected when the application was foregrounded or backgrounded on the device. **IOS**:A string value representing the state of the location when it was collected. Possible value - unknown, passive, regular, visit_entry, visit_exit|String `[bground,fground, unknown, passive, regular, visit_entry, visit_exit]`|`bground`|`fground`|
 |`carrier_name`|Name of the mobile network carrier|String|`T Mobile`|`T Mobile`|
 |`wifi_ssid`|A string value representing the ssis of the wifi to which the device is connected to|String|`Jungle`|`Jungle`|
