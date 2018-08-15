@@ -2,7 +2,7 @@ The following table provides an overview of the fields you can transmit to the a
 
 |Parameter|Description|Datatype|Example Android|Example iOS|
 |---|---|---|---|---|
-|`utc_timestamp`|The time at which this location was determined.|Long|`1508369672`|`1508356559`|
+|`utc_timestamp`|The time at which this location was determined [in sec]|Long|`1508369672`|`1508356559`|
 |`latitude`|Latitude of the device in degrees|Decimal|`37.773972`|`37.773972`|
 |`longitude`|Longitude of the device in degrees|Decimal|`-122.431297`|`-122.431297`|
 |`horizontal_accuracy`|The radius of uncertainty for the location, measured in meters.|Decimal|`23.6700000762`|`12.323`|
